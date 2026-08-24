@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Personal data - never commit
+applications.csv
+master_resume.local.md
+
+# Generated application documents (contain personal contact details)
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
